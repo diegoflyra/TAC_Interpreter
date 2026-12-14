@@ -1,0 +1,7 @@
+main:
+    cond = true
+    x = 1
+    ifFalse cond goto LFim
+    x = 2
+LFim:
+    return 0

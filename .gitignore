@@ -10,5 +10,6 @@
 !src/
 !src/*.rs
 
-# os testes ficam só na máquina local
-src/testes.rs
+# os testes leem estes arquivos com include_str!
+!exemplos/
+!exemplos/*.txt

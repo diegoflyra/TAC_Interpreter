@@ -1,0 +1,11 @@
+main:
+    a = true
+    b = false
+    ifFalse a goto LFalse
+    ifFalse b goto LFalse
+    x = true
+    goto LFim
+LFalse:
+    x = false
+LFim:
+    return 0

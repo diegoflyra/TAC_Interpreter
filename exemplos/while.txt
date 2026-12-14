@@ -1,0 +1,10 @@
+main:
+    i = 5
+    soma = 0
+LLoop:
+    ifFalse i goto LFim
+    soma = soma + i
+    i = i - 1
+    goto LLoop
+LFim:
+    return 0
